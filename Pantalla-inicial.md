@@ -2,7 +2,7 @@
 
 - Se ha desarrollado una pantalla con un listado usando FlatList y los datos son cargados desde el web
 services de la NASA.
-
+- Para la navegación entre pantallas se ha utilizado 
 - Acompañamos una captura de pantalla
 
-![Pantalla Inicial](Pt3-React-Native/capturas/Captura de pantalla 2018-10-06 a las 20.08.56.jpg)
+![Pantalla Inicial](https://github.com/JosepCristobal/Pt3-React-Native/blob/master/capturas/Captura%20de%20pantalla%202018-10-06%20a%20las%2020.09.11.jpg)

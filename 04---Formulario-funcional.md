@@ -8,7 +8,7 @@
 
 - También se ha aplicado la posibilidad de hacer scroll, por si fuera necesario.
 
-- El el inputText del "description" se ha habilitado la multilinea para poder escribir un párrafo
+- El el inputText del "description" se ha habilitado la multilinea para poder escribir un párrafo.
 
 -Adjuntamos captura de pantalla
 

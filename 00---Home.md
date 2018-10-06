@@ -20,5 +20,5 @@ en las diapositivas del curso​ (Recomendado ​react-native-router-flux​)
 - Para no cargar la app, se han filtrado los datos a un año y un tema en concreto, 2009 y landing respectivamente.
 - El link del WebService que se ha utilizado es: https://images-api.nasa.gov/search?q=Atlantis%20landing%2009
 - La documentación la podemos encontrar en : DOC https://images.nasa.gov/docs/images.nasa.gov_api_docs.pdf.
-- Se ha utilizado Axios para acceder a los [WebServices](https://github.com/JosepCristobal/Pt3-React-Native/wiki/WebService).
+- Se ha utilizado Axios para acceder a los 
 

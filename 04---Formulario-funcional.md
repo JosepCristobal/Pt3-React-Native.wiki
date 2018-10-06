@@ -6,7 +6,7 @@
  - Image Picker para la captura de imágenes.
  - Date Picker para la captura de fechas.
 - También se ha aplicado la posibilidad de hacer scroll, por si fuera necesario.
-- El el inputText se ha habilitado la multilinea para pode
+- El el inputText del "description" se ha habilitado la multilinea para poder escribir un párrafo
 -Adjuntamos captura de pantalla
 
 ![Formulario funcional](https://github.com/JosepCristobal/Pt3-React-Native/blob/master/capturas/Captura%20de%20pantalla%202018-10-06%20a%20las%2020.11.05.jpg)
